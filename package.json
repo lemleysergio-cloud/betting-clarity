@@ -1,0 +1,22 @@
+{
+    "name": "betting-clarity",
+    "version": "1.0.0",
+    "description": "Betting Clarity App",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "@capacitor/core": "^8.1.0",
+        "@revenuecat/purchases-capacitor": "^12.1.2",
+        "@revenuecat/purchases-capacitor-ui": "^12.1.2",
+        "chart.js": "^4.5.1"
+    },
+    "devDependencies": {
+        "@capacitor/cli": "^8.1.0",
+        "@capacitor/ios": "^8.1.0",
+        "vite": "^5.0.0"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "appId": "com.bettingclarity.app",
+    "appName": "Betting Clarity",
+    "webDir": "dist",
+    "server": {
+        "url": "http://10.0.0.186:5173",
+        "cleartext": true
+    }
+}
